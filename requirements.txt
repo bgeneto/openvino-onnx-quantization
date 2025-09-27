@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence_transformers
+transformers
+datasets
+numpy
+optimum[openvino]
+optimum[onnxruntime]
+tqdm
+datasets
+onnx
+onnxruntime
+onnxruntime-tools
+accelerate
