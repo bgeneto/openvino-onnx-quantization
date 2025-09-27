@@ -1,5 +1,6 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch
+pyarrow<21.0.0
 sentence_transformers
 transformers
 datasets
